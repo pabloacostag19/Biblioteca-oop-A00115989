@@ -1,7 +1,7 @@
 ﻿using Npgsql;
 
 // Conexión a la base de datos
-const string connString = "Host=localhost;Port=5432;Database=biblioteca;Username=postgres;Password=Nomelace#001";
+const string connString = "Host=localhost;Port=5432;Database=biblioteca;Username=postgres;Password=TU_CONTRASEÑA_BRO";
 
 await using var conn = new NpgsqlConnection(connString);
 try
